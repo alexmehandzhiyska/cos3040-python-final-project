@@ -1,0 +1,11 @@
+name,id,email,major,type,thesis_title,research_area,grades
+Ivan,1,ivan@gmail.com,Computer Science,Student,,,COS1020:85;INF1030:92;MAT1003:78
+Ivana,2,ivana@gmail.com,INF,Student,,,INF1030:95;INF2040:88;COS1020:91
+Dana,3,dana@gmail.com,PSY,GraduateStudent,The Relationship Between Bilingualism and Cognitive Flexibility,Cognitive Psychology,MAT1003:97;MAT1004:94;PHY1001:86
+Mario,4,mario@gmail.com,Computer Science,Student,,,PSY1001:92;PSY1002:89;PSY2002:85
+Mihail,5,mihail@yahoo.com,Mathematics,Student,,,COS1020:82;MAT1003:76;ENG1002:88
+Todor,6,todor@gmail.com,Physics,Student,,,PHY1001:88;PHY1002:85;MAT1003:90
+Jessy,7,jessy@gmail.com,COS,Student,,,INF2040:92;INF1030:87;MAT1003:84
+Leonard,8,leonard@gmail.com,COS,Student,,,INF2040:88;INF1030:68;MAT1003:72
+Alex,9,alex@gmail.com,Engineering,Student,,,ENG1002:79;MAT1003:85;PHY1001:81
+Robert,10,robert@gmail.com,Biology,GraduateStudent,Genetic Research in Modern Medicine,Genetics,BIO101:95;BIO202:92;CHEM101:88
